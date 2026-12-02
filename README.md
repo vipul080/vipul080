@@ -59,7 +59,6 @@
 | [**VeloCommerce**](https://github.com/vipul080/VeloCommerce) | Production-style e-commerce REST API | Java 21 · Spring Boot · PostgreSQL · Redis · JWT · JPA |
 | [**NextIn**](https://github.com/vipul080/NextIn) | Clinic and doctor management REST API | Spring Boot · JPA · Flyway · Testcontainers |
 | [**LearnGrid-API**](https://github.com/vipul080/LearnGrid-API) | Secure role-based LMS backend with automated testing | Spring Boot · Spring Security · JWT · PostgreSQL · Docker |
-| [**jobseeker**](https://github.com/vipul080/jobseeker) | Search jobs, apply, and track applications | Java 21 · Spring Boot · Thymeleaf |
 
 <hr/>
 
