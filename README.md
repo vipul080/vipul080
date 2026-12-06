@@ -55,11 +55,10 @@
 
 | Project | Description | Stack |
 |---|---|---|
-| [**AgriShare**](https://github.com/vipul080/AgriShare) | Peer-to-peer agricultural equipment sharing platform | Spring Boot · Docker |
 | [**VeloCommerce**](https://github.com/vipul080/VeloCommerce) | Production-style e-commerce REST API | Java 21 · Spring Boot · PostgreSQL · Redis · JWT · JPA |
 | [**NextIn**](https://github.com/vipul080/NextIn) | Clinic and doctor management REST API | Spring Boot · JPA · Flyway · Testcontainers |
 | [**LearnGrid-API**](https://github.com/vipul080/LearnGrid-API) | Secure role-based LMS backend with automated testing | Spring Boot · Spring Security · JWT · PostgreSQL · Docker |
-
+| [**AgriShare**](https://github.com/vipul080/AgriShare) | Peer-to-peer agricultural equipment sharing platform | Spring Boot · Docker |
 <hr/>
 
 <h2>⚡ Currently Working On</h2>
