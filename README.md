@@ -53,13 +53,12 @@
 
 <h2>🚀 Projects</h2>
 
-| Project | Description | Stack |
-|---|---|---|
-| [**VeloCommerce**](https://github.com/vipul080/VeloCommerce) | Production-style e-commerce REST API | Java 21 · Spring Boot · PostgreSQL · Redis · JWT · JPA |
-| [**NextIn**](https://github.com/vipul080/NextIn) | Clinic and doctor management REST API | Spring Boot · JPA · Flyway · Testcontainers |
-| [**LearnGrid-API**](https://github.com/vipul080/LearnGrid-API) | Secure role-based LMS backend with automated testing | Spring Boot · Spring Security · JWT · PostgreSQL · Docker |
-| [**AgriShare**](https://github.com/vipul080/AgriShare) | Peer-to-peer agricultural equipment sharing platform | Spring Boot · Docker |
-<hr/>
+| Project | Description | Stack | Live |
+|---|---|---|---|
+| [**VeloCommerce**](https://github.com/vipul080/VeloCommerce) | Production-style e-commerce REST API | Java 21 · Spring Boot · PostgreSQL · Redis · JWT · JPA | [App](https://140-245-202-165.sslip.io) · [API docs](https://140-245-202-165.sslip.io/swagger-ui/index.html) |
+| [**NextIn**](https://github.com/vipul080/NextIn) | Clinic queue and token system: safe concurrent booking, live queue updates over SSE, multilingual AI booking assistant, React web app | Java 21 · Spring Boot · PostgreSQL · Flyway · Spring Security · JWT · Spring AI · React · Docker | [App](https://129-225-64-168.sslip.io) · [API docs](https://129-225-64-168.sslip.io/swagger-ui/index.html) |
+| [**LearnGrid-API**](https://github.com/vipul080/LearnGrid-API) | Secure role-based LMS backend with automated testing | Spring Boot · Spring Security · JWT · PostgreSQL · Docker | [API docs](https://learngrid.129-225-64-168.sslip.io/swagger-ui/index.html) |
+| [**KisanShare**](https://github.com/vipul080/AgriShare) | Peer-to-peer farm equipment sharing platform | Java · Spring Boot · PostgreSQL · Flyway · JWT · Docker | |
 
 <h2>⚡ Currently Working On</h2>
 
