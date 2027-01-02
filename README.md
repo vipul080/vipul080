@@ -76,7 +76,7 @@
 <li>Advanced Backend Scaling</li>
 </ul>
 
-<h2>🎯 2026 Goals</h2>
+<h2>🎯 2027 Goals</h2>
 
 <ul>
 <li>Land a Java backend developer role</li>
